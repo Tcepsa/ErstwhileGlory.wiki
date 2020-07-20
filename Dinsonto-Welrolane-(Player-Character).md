@@ -1,0 +1,24 @@
+# Dinsonto "Din" Welrolane
+
+**High Concept**:  Thief Out of Retirement  
+**Trouble**:       I'll Do Anything for the McGuffin  
+**Other Aspects**: Never Betrayed Again; Knives Up My Sleeves; Honor Among Thieves
+
+|Approach|Modifier|
+|-|-|
+|Careful  |+2 (Fair)    |
+|Clever   |+1 (Average) |
+|Flashy   |+1 (Average) |
+|Forceful |+0 (Mediocre)|
+|Quick    |+2 (Fair)    |
+|Sneaky   |+3 (Good)    |
+
+Because I am a Thief Out of Retirement, once per game session I can find
+extra valuables.
+
+Because I have Knives Up My Sleeves, I get a +2 when I Sneakily attack
+when my opponent is at range. (Throwing Knives)
+
+Refresh: 3
+
+Dinsonto Welrolane, known to most as Din, spent most of his life as a thief, sneaking in the shadows, picking locks, making most of his gains by taking from others. After a brief time in retirement, [REDACTED].
