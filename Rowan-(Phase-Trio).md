@@ -1,0 +1,1 @@
+While drifting after the war, Rowan started a fight in a bar because some patrons were mouthing off about the Old Country and they couldn’t just let that slide. They lost, badly, and were tossed in jail to cool off for the night.
