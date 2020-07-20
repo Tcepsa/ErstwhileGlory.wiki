@@ -2,4 +2,4 @@ About a year back, Fay was performing card tricks outside of the Goodsprings Hom
 
 John
 -------------
-<PC name> happened to be in the town this day and decided to stop and watch the the show. Having been trained to be sneaky when needed himself, one person's movements/behavior stood out and seemed off, so he decided to pay attention to them. The suspicion was not unfounded because during the show while everyone was focused on the illusions, this person very quickly and deftly removed a lot of the money while pretending to put in a tip. I called attention to this thief and he took off. Being very a quick person I took off after them
+<PC name> happened to be in the town this day and decided to stop and watch the the show. Having been trained to be sneaky when needed himself, one person's movements/behavior stood out and seemed off, so he decided to pay attention to them. The suspicion was not unfounded because during the show while everyone was focused on the illusions, this person very quickly and deftly removed a lot of the money while pretending to put in a tip. I called attention to this thief and they took off. Being very a quick person I took off after them
