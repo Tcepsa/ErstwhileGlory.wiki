@@ -1,0 +1,3 @@
+It was a heist for the greatest treasure in the world, or so we were told, with the reward to be split equally among the four of us. Everything had gone according to plan. We got past the guards undetected, through the traps without setting them off. With our hands on the price, our betrayer struck. I escapes and survived, but just barely.
+
+(Suggestion: Maybe your character saved Din's life? Maybe your character was part of the heist?)
