@@ -1,0 +1,1 @@
+I had just left my temple and was traveling towards the nearest large town when I got jumped on the road by a group of bandits who were demanding too much from me
