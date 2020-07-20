@@ -4,12 +4,12 @@ Trouble
      Has been kind a shut off from the world so might be a little out of touch/naive. Especially if the cataclysm was recent and things are maybe a little more chaotic than they were?
 
 #### Good 
-     * Quick
+* Quick
 #### Fair
-     * Forceful
-     * Sneaky
+* Forceful
+* Sneaky
 #### Average
-     * Clever
-     * Careful 
+* Clever
+* Careful 
 #### Mediocre
-     * Flashy
+* Flashy
