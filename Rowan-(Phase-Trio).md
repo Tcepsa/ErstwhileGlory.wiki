@@ -1,1 +1,4 @@
 While drifting after the war, Rowan started a fight in a bar because some patrons were mouthing off about the Old Country and they couldn’t just let that slide. They lost, badly, and were tossed in jail to cool off for the night.
+
+### Encounter with Fay
+While in jail, they ran into Fay, who had been picked off the street for illegal impersonation of a magic user. Upon noticing a bit of rope peaking out of the slightly-battered Rowan's bag, Fay decided to try to cheer them up with some fun art and began trying to grab the rope out of their bag. Upon hearing the sound of rustling in the otherwise quiet jail, Rowan awoke and quickly jumped into Battle Ready mode. Fay, caught of guard, tried to quickly explain herself, and, after some convincing, Rowan let Fay make a fun butterfly knot with their rope.
