@@ -13,3 +13,9 @@ Has a decent collection of artifacts and texts and potentially a scientific-ish 
 ## Cosukar, The Empire that Fell
 [[The Empire that Fell]]
 
+
+## Camilla Blaze (spoiled daughter of local noble)
+* Has it in for Rowan
+
+Was involved in altercation with Rowan at bar, attempted to have him locked away forever.  She was badmouthing Cosukar, he dumped a full stein of beer over her, and things escalated from there.
+
