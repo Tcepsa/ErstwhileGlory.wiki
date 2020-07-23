@@ -19,3 +19,6 @@ Has a decent collection of artifacts and texts and potentially a scientific-ish 
 
 Was involved in altercation with Rowan at bar, attempted to have him locked away forever.  She was badmouthing Cosukar, he dumped a full stein of beer over her, and things escalated from there.
 
+
+## Order of the Well
+Dedicated to the acquisition and preservation of knowledge.  Generally reclusive, but sometimes they send out field agents.  They recognize that sometimes knowledge can be physically difficult to obtain, or keep, and train themselves accordingly.
