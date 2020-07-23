@@ -26,3 +26,5 @@ when my opponent is at range. (Throwing Knives)
 ## Background
 
 Dinsonto Welrolane, known to most as Din, spent most of his life as a thief, sneaking in the shadows, picking locks, making most of his gains by taking from others. After a brief time in retirement, [REDACTED].
+
+Din is around 50 years old, wiry, with a long grey beard. He always dresses in an unassuming, loose brown cloak with broad sleeves. His clothing always blends in the crowds such that nobody takes notice of him.
