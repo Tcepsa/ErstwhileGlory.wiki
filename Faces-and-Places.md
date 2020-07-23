@@ -22,3 +22,7 @@ Was involved in altercation with Rowan at bar, attempted to have him locked away
 
 ## Order of the Well
 Dedicated to the acquisition and preservation of knowledge.  Generally reclusive, but sometimes they send out field agents.  They recognize that sometimes knowledge can be physically difficult to obtain, or keep, and train themselves accordingly.
+
+
+## The Reckoning
+The war after the Cataclysm in which Cosukar's neighbors settled old scores with them.
