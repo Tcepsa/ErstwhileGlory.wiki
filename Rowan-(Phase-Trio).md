@@ -6,7 +6,7 @@ While in jail, they ran into Fay, who had been picked off the street for illegal
 
 ### Encounter with Din
 
-After [Rowans' invaluable assistance in seeking revenge](Dinsonto-Welrolane-(Phase-Trio\)#rowan), Din kept tabs on Rowan's drifting. That brashness and bloodlust was bound to get them into trouble someday, and Din felt obligated to return the favor. It wasn't unusual for Rowan to get into fights and spend the night cooling off in the local jail. Unbeknownst to Rowan, Din had discreetly used his connections more than once to ensure that any charges would be dropped.
+After [Rowans' invaluable assistance in seeking revenge](https://github.com/Tcepsa/ErstwhileGlory/wiki/Dinsonto-Welrolane-(Phase-Trio)#rowan), Din kept tabs on Rowan's drifting. That brashness and bloodlust was bound to get them into trouble someday, and Din felt obligated to return the favor. It wasn't unusual for Rowan to get into fights and spend the night cooling off in the local jail. Unbeknownst to Rowan, Din had discreetly used his connections more than once to ensure that any charges would be dropped.
 
 Tonight wasn't just another bar fight, though. One of the patrons involved was the spoiled daughter of a local noble, and she intended to make serious trouble for Rowan. While Rowan sat in jail with Fay thinking this was no different than before, she was pulling powerful strings to have Rowan rot in a dungeon for the rest of their life. Fortunately that same string pulling quickly got Din's attention.
 
