@@ -26,3 +26,11 @@ Dedicated to the acquisition and preservation of knowledge.  Generally reclusive
 
 ## The Reckoning
 The war after the Cataclysm in which Cosukar's neighbors settled old scores with them.
+
+## The Goodsprings Home for Misplaced Children
+Orphanage, run by the Goodsprings.  Started by Merida's parents.  Fay was a youth when the Cataclysm happened and her parents left her at the Home for unknown reasons.
+
+## Merida Goodsprings
+* Mother figure to Fay
+
+Middle-aged/older lady, runs the Goodsprings Home for Misplaced Children.  Kindly, actually cares for the children and does her best to do right by them.  Mostly just her keeping the place going, relies on donations from folks.  Generally well-supported by alumni, who have done reasonably well in the aftermath of the Cataclysm with the skills she taught them.
