@@ -2,6 +2,6 @@ I had just left my temple and was traveling towards the nearest large town when 
 
 ## Din
 
-I was heading out of town in the opposite direction and stumbled across *NAME* being jumped by the bandits. I'm a believer in *Honor Among Thieves*, and often turn a blind eye towards crime, but that tolerance has its limits, particularly with violence against innocents. In a flash, knives seemed to appear out of nowhere into my hands. The bandits, seeing the odds are no longer so stacked in their favor, fled.
+I was heading out of town in the opposite direction and stumbled across Dorn being jumped by the bandits. I'm a believer in *Honor Among Thieves*, and often turn a blind eye towards crime, but that tolerance has its limits, particularly with violence against innocents. In a flash, knives seemed to appear out of nowhere into my hands. The bandits, seeing the odds are no longer so stacked in their favor, fled.
 
-However, the bandits still made off with one of *NAME*'s important and rare books, collected as part of a quest for knowledge. I offered to use my criminal connections to help *NAME* recover it… for a price. Though *NAME* still didn't seem to understand that I was a professional thief.
+However, the bandits still made off with one of Dorn's important and rare books, collected as part of a quest for knowledge. I offered to use my criminal connections to help Dorn recover it… for a price. Though Dorn still didn't seem to understand that I was a professional thief.
