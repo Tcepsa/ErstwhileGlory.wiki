@@ -2,9 +2,9 @@
 #### Player: Frances
 
 #### Description:
+1. Big Sword
 * Brash
 * Swole
-* Big Sword
 * Will Fight You
 
 #### Aspects:
