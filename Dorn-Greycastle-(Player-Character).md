@@ -16,7 +16,7 @@ Trouble:
 * Flashy
 
 Stunts 
-Because of my slightly usual fighting style I get a +2 when I attack forcefully with my opponent is injured/on the back foot
+Because of my slightly unusual fighting style I get a +2 when I attack forcefully with my opponent is injured/on the back foot
 
 (Inactive?)
 Because of my training in walking quietly I get a +2 when I sneaky try to get around someone when sound is the only give away 
