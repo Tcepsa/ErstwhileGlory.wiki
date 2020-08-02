@@ -1,7 +1,6 @@
 August 2, 2020
 
-* Session 1
-They escaped from the prison and ended up at Dorn's place b/c Fay knew where he
+Led by Din, Rowan and Fay escaped from the prison and ended up at Dorn's place b/c Fay knew where he
 was staying and he'd helped them out in the past.
 
 If you say "magic" and it's not, people will get bent out of shape (still salty
