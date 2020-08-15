@@ -6,12 +6,12 @@ One of my old acquaintances broke me out of jail, which was pretty cool of him. 
 Fay had a place we could crash which was pretty cool of her (see, Din? It is useful to bring along jail buddies in a jailbreak). Turns out this is that guy who I thought was chasing some person for no reason but was actually trying to stop them from stealing Fay’s busking money. That was embarrassing! Good thing I had plenty of money to replace the stolen money!
 </p></details>
 
-### Day 2:
+<details><summary>Day 2:</summary> <p>
 
 Okay it turns out that Din’s been actively keeping tabs on me which is kinda weird. Idk how I feel about that. On the one hand it’s nice he’s been watching out for me, but on the other hand, there’re a lot of ways he could have repaid his “debt” to me (what debt even?) that didn’t involve lowkey stalking me for like a year. Din says that his involvement is why I’ve been so “lucky” this last year, but really, I think my luck is why he’s been involved in getting me out of scrapes. I mean seriously, how much luck does it take to leave such an impression on someone you knew for like a day that they stalk you “keep tabs on you” for an entire year?
 Anyways, Dorn’s the guy who gave us a place to sleep last night. He’s investigating the disappearance of magic. Maybe he can find out how to bring it back? That’d be cool. There’s… a lot that magic could fix in the world right now.
 Dorn had heard about some sorta magicker that lives in this area, who maybe has some sort of knowledge about why magic went away? Or how to bring it back? That’s unclear right now. Should probably ask Dorn what he thinks this person knows. Dorn didn’t know how to find the person but Din has “connections,” so he set up a meeting with some guy who apparently knows how to get us in contact with the magicker. (Seriously though, how shady is Din? I mean he’s a good fighter and seems honest enough but this guy he brought us to is so paranoid I look like I was born yesterday). He sent us on some quest to some haunted ruins, which hopefully will let me bash some sort of skulls in, even if they’re just undead skulls. If it’s just stuff that I can’t hit properly like ghosts I’m going to be SO mad.
-
+</p></details>
 
 ### Day 3:
 
