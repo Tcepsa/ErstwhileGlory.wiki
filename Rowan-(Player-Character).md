@@ -21,7 +21,7 @@
 * Sneaky - 0
 
 #### Stunts:
-As a spellsword, can cast Compel Duel once per session (or _potentially_ once per fight)
+As a spellsword, can cast Compel Duel once per fight
 
 
 #### Bio:
