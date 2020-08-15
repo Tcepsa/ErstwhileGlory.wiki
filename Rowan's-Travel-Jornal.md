@@ -24,3 +24,8 @@ The rest of our travel for the day was without incident. We made camp for the ni
 We spent most of today following Fay and that shoddy map Dorn’s “friend” gave us. (Lent us? Does he want this back? Does he know what adventuring does to a map?) Thankfully Fay seems to be a pro at reading these kinds of maps because this one is nothing like a regular map. Anyways we seemed to get into the right area, but had to camp for the night before we found the ruins themselves.
 Although the day’s travel was mostly uneventful, in the middle of the night there was a scream that woke me up and seemed to rattle Dorn a bit. Someone was unsure if we should go see if someone needed our help but I convinced him we had to go help, so we woke up the Din and Fay to help us on our rescue. Which, of course, did end up being a rescue, thank you very much, as there was some sort of magic scholar guy injured in the ruins. He and Dorn seemed to be in similar secret societies, but at least Dorn didn’t sprain his ankle because of a couple of wild dogs. This guy--Estèban--had some neat gizmos though. We’ll have to give him a more thorough dressing down tomorrow, but since Dorn seems to trust him we probably don’t need to be extremely careful...but he definitely won’t be watching my back when we go into the ruins tomorrow.
 </p></details>
+
+### Session 2
+<details><summary>Day 5: (part 1)</summary> <p>
+
+</p></details>
