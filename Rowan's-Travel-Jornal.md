@@ -13,13 +13,13 @@ Anyways, Dorn’s the guy who gave us a place to sleep last night. He’s invest
 Dorn had heard about some sorta magicker that lives in this area, who maybe has some sort of knowledge about why magic went away? Or how to bring it back? That’s unclear right now. Should probably ask Dorn what he thinks this person knows. Dorn didn’t know how to find the person but Din has “connections,” so he set up a meeting with some guy who apparently knows how to get us in contact with the magicker. (Seriously though, how shady is Din? I mean he’s a good fighter and seems honest enough but this guy he brought us to is so paranoid I look like I was born yesterday). He sent us on some quest to some haunted ruins, which hopefully will let me bash some sort of skulls in, even if they’re just undead skulls. If it’s just stuff that I can’t hit properly like ghosts I’m going to be SO mad.
 </p></details>
 
-### Day 3:
+<details><summary>Day 3:</summary> <p>
 
 We snuck out of the city without incident, which is impressive because I was already wanted (already! It’s only been like one day!) for escaping jail. Who dares incarcerate me? Why??? I’m awesome, why would people want to lock me up :(. Getting out of the city I put on a fantastically convincing performance of a wounded soldier, supported by Din, Fay, and Dorn. ‘Twas truly one of the best performances I’ve ever done. Those guards had no idea I wasn’t some poor soldier traveling out of the city to get some hard-earned rest.
 The rest of our travel for the day was without incident. We made camp for the night and no one noticed anything dangerous the entire night.
+</p></details>
 
-
-### Day 4:
+<details><summary>Day 4:</summary> <p>
 
 We spent most of today following Fay and that shoddy map Dorn’s “friend” gave us. (Lent us? Does he want this back? Does he know what adventuring does to a map?) Thankfully Fay seems to be a pro at reading these kinds of maps because this one is nothing like a regular map. Anyways we seemed to get into the right area, but had to camp for the night before we found the ruins themselves.
 Although the day’s travel was mostly uneventful, in the middle of the night there was a scream that woke me up and seemed to rattle Dorn a bit. Someone was unsure if we should go see if someone needed our help but I convinced him we had to go help, so we woke up the Din and Fay to help us on our rescue. Which, of course, did end up being a rescue, thank you very much, as there was some sort of magic scholar guy injured in the ruins. He and Dorn seemed to be in similar secret societies, but at least Dorn didn’t sprain his ankle because of a couple of wild dogs. This guy--Estèban--had some neat gizmos though. We’ll have to give him a more thorough dressing down tomorrow, but since Dorn seems to trust him we probably don’t need to be extremely careful...but he definitely won’t be watching my back when we go into the ruins tomorrow.
