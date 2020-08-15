@@ -1,4 +1,4 @@
-<details><summary>Session 1</summary> <p>
+### Session 1
 
 <details><summary>Day 1:</summary> <p>
 
