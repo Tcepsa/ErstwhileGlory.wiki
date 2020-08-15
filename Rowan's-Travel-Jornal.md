@@ -1,4 +1,5 @@
 <details><summary>Session 1</summary> <p>
+
 ### Day 1:
 
 One of my old acquaintances broke me out of jail, which was pretty cool of him. Apparently, he heard that I’d gotten into more trouble than I thought and came to break me out. I convinced him to bring Fay along since she was incarcerated with me >:( since she doesn’t deserve to be in jail and also shes got some cool tricks up her sleeve (haha pun intended).  I’m still kinda pissed Din didn’t let me kill any of those guards though. Those guards didn’t even tell me they were gonna keep me in there forever so they really do deserve it. We had some deep conversations during those late-night guard shifts. At any point they could have told me I wasn’t going to be released. But no! They had to just go around lying to me. And Din wouldn’t even let me take revenge! We had to “be stealthy” and “not attract the entire city’s guard.” What a nerd.
