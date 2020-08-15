@@ -1,4 +1,4 @@
-### Session 1
+<details><summary>Session 1</summary><blockquote>
 
 <details><summary>Day 1:</summary> <p>
 
@@ -29,3 +29,4 @@ Although the day’s travel was mostly uneventful, in the middle of the night th
 <details><summary>Day 5: (part 1)</summary> <p>
 
 </p></details>
+</blockquote>
