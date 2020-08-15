@@ -1,6 +1,4 @@
-### [Session 1]
-
-
+<details><summary>Session 1</summary> <p>
 ### Day 1:
 
 One of my old acquaintances broke me out of jail, which was pretty cool of him. Apparently, he heard that I’d gotten into more trouble than I thought and came to break me out. I convinced him to bring Fay along since she was incarcerated with me >:( since she doesn’t deserve to be in jail and also shes got some cool tricks up her sleeve (haha pun intended).  I’m still kinda pissed Din didn’t let me kill any of those guards though. Those guards didn’t even tell me they were gonna keep me in there forever so they really do deserve it. We had some deep conversations during those late-night guard shifts. At any point they could have told me I wasn’t going to be released. But no! They had to just go around lying to me. And Din wouldn’t even let me take revenge! We had to “be stealthy” and “not attract the entire city’s guard.” What a nerd.
@@ -24,5 +22,4 @@ The rest of our travel for the day was without incident. We made camp for the ni
 
 We spent most of today following Fay and that shoddy map Dorn’s “friend” gave us. (Lent us? Does he want this back? Does he know what adventuring does to a map?) Thankfully Fay seems to be a pro at reading these kinds of maps because this one is nothing like a regular map. Anyways we seemed to get into the right area, but had to camp for the night before we found the ruins themselves.
 Although the day’s travel was mostly uneventful, in the middle of the night there was a scream that woke me up and seemed to rattle Dorn a bit. Someone was unsure if we should go see if someone needed our help but I convinced him we had to go help, so we woke up the Din and Fay to help us on our rescue. Which, of course, did end up being a rescue, thank you very much, as there was some sort of magic scholar guy injured in the ruins. He and Dorn seemed to be in similar secret societies, but at least Dorn didn’t sprain his ankle because of a couple of wild dogs. This guy--Estèban--had some neat gizmos though. We’ll have to give him a more thorough dressing down tomorrow, but since Dorn seems to trust him we probably don’t need to be extremely careful...but he definitely won’t be watching my back when we go into the ruins tomorrow.
-
-### [End of Session 1]
+</p></details>
