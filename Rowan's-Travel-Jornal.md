@@ -32,4 +32,10 @@ Thankfully we fought them off before they took much of my granola. Estèban had 
 
 After I reportioned the remaining granola, we made our way to the ruins. The size of these ruins were vastly overstated; these ruins are only a couple buildings. We started exploring the ruins, found some highly suspicious statues, found a highly suspicious ghost lady, she almost tried to kill us, i stuck my hand in her chest, she's having a mental breakdown, everything's fine.
 </p></blockquote></details>
-</blockquote>
+</blockquote> </details>
+<details><summary>Session 3</summary><blockquote>
+<details><summary>Day 5: (part 2)</summary> <blockquote> <p>
+
+
+</blockquote></details>
+</blockquote></details>
