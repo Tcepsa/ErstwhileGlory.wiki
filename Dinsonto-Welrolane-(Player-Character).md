@@ -17,10 +17,7 @@ Refresh: 3
 
 ## Stunts
 
-Because I am a Thief Out of Retirement, once per game session I can find
-extra valuables.
-
-Once per session, Din can get a +2 bonus to using the dowsing rod when
+Once per day, Din can get a +2 bonus to using the dowsing rod when
 he holds it the correct way.
 
 Because I have Knives Up My Sleeves, I get a +2 when I Sneakily attack
