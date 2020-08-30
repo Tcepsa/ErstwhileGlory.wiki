@@ -3,7 +3,7 @@ Fay runs as well
 Dorn follows more cautiously
 Din follows reluctantly behind everyone else, keeping an eye on everything
 
-Made up a map of the basement
+{Made up a map of the basement}
 
 Dim lights along hallway; gloomy but passable
 
