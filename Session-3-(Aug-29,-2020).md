@@ -49,7 +49,9 @@ There's a box under the bench that is unexpectedly well-preserved with a lock an
 
 Din used dowsing rod; Not clear whether it's magical or not.
 
-Rowan gives explosive marbles to Fay, pulls out dagger, carefully lifts the lid of the box slowly.  Seems fine, so they pull out the box and open it the rest of the way.
+Din picks the lock no problem.
+
+Rowan gives explosive marbles to Fay, pulls out dagger, carefully lifts the lid of the box slowly.  Can only get it open about an inch before it hits the bottom of the stone shelf.  Seems fine, so they pull out the box and open it the rest of the way.
 
 There are three very large rats in the box, and when the lid gets to about halfway open, they suddenly wake up and climb out and attack!
 
