@@ -1,7 +1,7 @@
 Name: Fay Presto
 Player: Tanner
 
-### ASPECTS
+### Aspects
 High concept: Former Performer for Cirque de Lune
 Trouble: (I'm having *trouble* with this one. Probably something to do with how performers are looked down upon often by members of society? I'm assuming that's probably the same in this world?)
 - Good at close up magic
@@ -14,6 +14,6 @@ Forceful: 0
 Quick: 2
 Sneaky: 2
 
-### STUNTS:
+### Stunts
 
 `Experienced Mediator` - Once per negotiation get +2 or reroll towards de-escalation efforts.
