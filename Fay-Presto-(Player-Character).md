@@ -13,3 +13,7 @@ Flashy: 3
 Forceful: 0
 Quick: 2
 Sneaky: 2
+
+Stunts:
+
+Once per negotiation get +2 or reroll towards deescalation efforts.
