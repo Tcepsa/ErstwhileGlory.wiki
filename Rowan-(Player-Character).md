@@ -11,6 +11,7 @@
 * High Concept: Spellsword of the Annihilated Country
 * Trouble: Rebel without a cause
 * Relentlessly hypervigilant
+* Immediately loyal
 
 #### Approaches
 * Flashy - 3
