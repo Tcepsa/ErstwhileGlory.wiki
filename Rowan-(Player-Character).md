@@ -22,7 +22,7 @@
 * Sneaky - 0
 
 #### Stunts:
-`Compel Duel`: As a spellsword, can `Compel Duel` with an opponent in battle once per fight. This forces an opponent to switch targets from any other NPC to Rowan. The compulsion lasts 3 rounds, during which Rowan and the target may only attack each other, though other combatants may attack either character.<br>
+`Compel Duel`: As a spellsword, can `Compel Duel` with an opponent in battle once per fight. This forces an opponent to switch targets from any other character to Rowan. The compulsion lasts 3 rounds, during which Rowan and the target may only attack each other, though other combatants may attack either character.<br>
 `You're Lucky You're Cute`: Reroll any non-positive `flashy` roll used to persuade an NPC. Inflicts `Don't push your luck, pal` (+1 to the target NPC's rolls against Rowan's `flashy` persuasion roles; effect stacks with each use).<br>
 `Loyal Sacrifice`: Because they are `relentlessly hypervigilant`, once per round of combat, Rowan may absorb the stress that someone else is about to take.
 
