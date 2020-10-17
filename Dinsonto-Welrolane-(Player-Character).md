@@ -33,3 +33,6 @@ Din is around 50 years old, wiry, with a long grey beard. He always
 dresses in an unassuming, loose brown cloak with broad sleeves. His
 clothing always blends in the crowds such that nobody takes notice of
 him.
+
+Din carries three throwing knives and can make three ranged attacks
+before he must fetch his knives.
