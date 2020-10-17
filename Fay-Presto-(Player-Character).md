@@ -17,3 +17,5 @@ Sneaky: 2
 ### Stunts
 
 `Experienced Mediator` - Once per negotiation get +2 or reroll towards de-escalation efforts.
+[]
+[]
