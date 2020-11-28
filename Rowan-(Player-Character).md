@@ -26,6 +26,21 @@
 `You're Lucky You're Cute`: Reroll any non-positive `flashy` roll used to persuade an NPC. Inflicts `Don't push your luck, pal` (+1 to the target NPC's rolls against Rowan's `flashy` persuasion roles; effect stacks with each use).<br>
 `Loyal Sacrifice`: Because they are `relentlessly hypervigilant`, once per round of combat, Rowan may absorb the stress that someone else is about to take.
 
+#### Conditions:
+
+`Dissociation`:
++ duration: fleeting (perform grounding exercises, lie down in a locked room for a few hours, full night's rest)
++ While this is active, Rowan cannot use stunts
++ While `dissociation` is active, gain the aspect `mind like split pea soup`. GM has 3 free invokes/compels. Compel to make Rowan miss information (doesn't hear NPC information, doesn't notice a trap)
+
+`Panic Attack`:
++ duration: fleeting (perform grounding exercises)
++ while `Panic Attack` is active, gain the aspect `no brain only sword`. GM has free invokes/compels. Compel to make them act more aggressively or take extra risks.
++ While this is active, Rowan cannot use stunts.
+
+`Flashback`:
++ duration: one round.
++ On Rowan's next turn, they must attack the closest enemy (or the enemy that acted most recently, for tie breakers). Afterward, activate `Panic Attack`. During the panic attack, gain the aspect `back on the front lines`. One free invoke for Rowan. Compel to mistake friend for foe. (No free GM compels).
 
 #### Bio:
 Was a frontline fighter of the Cosukar Empire. They're one of the last Cosukan soldiers, and witnessed most of their friends' deaths. The Reckoning was a brutal war for Cosukar; without the Empire's magic the soldiers were almost defenseless, while their less-magic-dependent opponents were still fairly competent with physical weapons. Rowan fought alongside their compatriots against the first waves of invaders empowered by the loss of magic. They lost battle after battle until eventually they were the sole survivor of an ambush; soon after, they deserted, traumatized to hell. For the rest of the war they hid, hoping no one would find them and drag them back. After the war, they drifted around the region, fighting for hire. 
