@@ -27,6 +27,12 @@
 `Loyal Sacrifice`: Because they are `relentlessly hypervigilant`, once per round of combat, Rowan may absorb the stress that someone else is about to take.
 
 #### Conditions:
+Conditions are temporary effects that take effect when Rowan takes three hits to their mental fatigue track. To clear this track:
++ it must be at least the end of the next session (or beginning of the next in-game day)
++ rowan must get good rest
++ rowan must have cleared all active `Conditions`.
+
+Rowan cannot clear their regular stress track until they have cleared their mental fatigue track.
 
 `Dissociation`:
 + duration: fleeting (perform grounding exercises, lie down in a locked room for a few hours, full night's rest)
