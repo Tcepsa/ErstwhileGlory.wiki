@@ -8,17 +8,12 @@
 ***
 
 ### Approaches
-
-#### Good 
-* Quick
-#### Fair
-* Forceful
-* Sneaky
-#### Average
-* Clever
-* Careful 
-#### Mediocre
-* Flashy
+* Careful +2 
+* Clever +2
+* Flashy +0
+* Forceful +2
+* Quick +3 
+* Sneaky +1
 
 ***
 
