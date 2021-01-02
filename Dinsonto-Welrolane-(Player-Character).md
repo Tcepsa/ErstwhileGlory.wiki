@@ -7,7 +7,7 @@
 |Approach|Modifier|
 |-|-|
 |Careful  |+2 (Fair)    |
-|Clever   |+1 (Average) |
+|Clever   |+2 (Fair)    |
 |Flashy   |+1 (Average) |
 |Forceful |+0 (Mediocre)|
 |Quick    |+2 (Fair)    |
