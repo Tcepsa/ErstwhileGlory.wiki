@@ -20,3 +20,4 @@
 ### Stunts
  
 - Because of my slightly unusual fighting style I get a +2 when I attack forcefully with my opponent is injured/on the back foot
+- Because I have my rat Katy, I get a +2 to carefully overcome a problem / create an advantage when I talk through the problem and my thoughts with Katy 
