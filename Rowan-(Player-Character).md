@@ -16,9 +16,9 @@
 #### Approaches
 * Flashy - 3
 * Careful - 2
-* Quick - 2
+* Forceful - 2
 * Clever - 1
-* Forceful - 1
+* Quick - 1
 * Sneaky - 0
 
 #### Stunts:
