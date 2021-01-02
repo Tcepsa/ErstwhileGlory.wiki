@@ -14,7 +14,7 @@
 * Immediately loyal
 
 #### Approaches
-* Flashy - 3
+* Flashy - 4
 * Careful - 2
 * Forceful - 2
 * Clever - 1
