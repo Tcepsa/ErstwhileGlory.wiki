@@ -48,9 +48,12 @@ Rowan cannot clear their regular stress track until they have cleared their ment
 + duration: one round.
 + On Rowan's next turn, they must attack the closest enemy (or the enemy that acted most recently, for tie breakers). Afterward, activate `Panic Attack`. During the panic attack, gain the aspect `back on the front lines`. One free invoke for Rowan. Compel to mistake friend for foe. (No free GM compels).
 
+#### Items:
++ Magic Sword -- Instantly recognizable Cosukaran sword. 
++ Magic Pen -- a pen that can write in the air. Ink color and transparency can be altered at will, similar to how one would write with dry erase markers. Any non-gas passing through the written ink erases or degrades it. (DM's choice).
+
 #### Bio:
 Was a frontline fighter of the Cosukar Empire. They're one of the last Cosukan soldiers, and witnessed most of their friends' deaths. The Reckoning was a brutal war for Cosukar; without the Empire's magic the soldiers were almost defenseless, while their less-magic-dependent opponents were still fairly competent with physical weapons. Rowan fought alongside their compatriots against the first waves of invaders empowered by the loss of magic. They lost battle after battle until eventually they were the sole survivor of an ambush; soon after, they deserted, traumatized to hell. For the rest of the war they hid, hoping no one would find them and drag them back. After the war, they drifted around the region, fighting for hire. 
-
 
 <details>
 <summary>
