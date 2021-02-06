@@ -13,6 +13,6 @@ Careful: 1 - Clever: 2 - Flashy: 3 - Forceful: 0 - Quick: 2 - Sneaky: 2
 
 `Experienced Mediator` - Once per negotiation get +2 or reroll towards de-escalation efforts.
 
-[]
+`Fake It 'Til You Make It` - +2 or reroll when using an artifact in a Flashy manner.
 
 []
