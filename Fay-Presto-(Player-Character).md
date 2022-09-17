@@ -8,10 +8,15 @@ Trouble: (I'm having *trouble* with this one. Probably something to do with how 
 - Raised in orphanage after the disappearance of magic
 
 Careful: 1
+
 Clever: 2
+
 Flashy: 3
+
 Forceful: 0
+
 Quick: 2
+
 Sneaky: 2
 
 ### Stunts
